@@ -1,4 +1,4 @@
-# Adding custom types
+# Adding custom types
 
 If you want your matrix to contain a custom type, you need to implement a couple of traits:
 - `Debug`
